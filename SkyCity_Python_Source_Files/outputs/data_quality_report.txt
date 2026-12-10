@@ -1,0 +1,49 @@
+SKYCITY DATA QUALITY REPORT
+Rows before duplicate removal: 1696
+Rows after duplicate removal: 1696
+Exact duplicate rows removed: 0
+Columns: 35
+Missing cells after cleaning: 0
+
+Missing values by column:
+  CuisineType: 0
+  RestaurantID: 0
+  RestaurantName: 0
+  Segment: 0
+  Subregion: 0
+  GrowthFactor: 0
+  AOV: 0
+  MonthlyOrders: 0
+  InStoreOrders: 0
+  InStoreRevenue: 0
+  UberEatsOrders: 0
+  DoorDashOrders: 0
+  SelfDeliveryOrders: 0
+  UberEatsRevenue: 0
+  DoorDashRevenue: 0
+  SelfDeliveryRevenue: 0
+  COGSRate: 0
+  OPEXRate: 0
+  CommissionRate: 0
+  DeliveryRadiusKM: 0
+  DeliveryCostPerOrder: 0
+  SD_DeliveryTotalCost: 0
+  InStoreNetProfit: 0
+  UberEatsNetProfit: 0
+  DoorDashNetProfit: 0
+  SelfDeliveryNetProfit: 0
+  InStoreShare: 0
+  UE_share: 0
+  DD_share: 0
+  SD_share: 0
+  Total Revenue: 0
+  Total Orders: 0
+  Delivery Orders: 0
+  Total Net Profit: 0
+  Profit Margin: 0
+
+Negative order values flagged:
+  InStoreOrders: 0
+  UberEatsOrders: 0
+  DoorDashOrders: 0
+  SelfDeliveryOrders: 0
